@@ -2,6 +2,11 @@
 title: "Breaking bonds, building mistrust: how coups reshape social capital in Africa"
 publication_types:
   - "2"
+authors:
+  - Linfeng Wang
+  - Michael Appiah-Kubi
+  - Joseph Amoah
+  - Philip Akrofi Atitianti and Jeneshia Jarrett
 doi: 10.1016/j.worlddev.2026.107553
 publication: World Development
 abstract: "Military coups have become an increasingly common yet understudied
