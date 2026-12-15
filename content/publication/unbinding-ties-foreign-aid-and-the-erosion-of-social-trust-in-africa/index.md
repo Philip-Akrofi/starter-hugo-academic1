@@ -25,7 +25,7 @@ abstract: Foreign aid dominates public investment in many African economies, yet
   These results imply that aid design which builds rather than replaces
   community cooperation can preserve the social infrastructure on which long-run
   development depends.
-draft: true
+draft: false
 featured: false
 image:
   filename: featured
